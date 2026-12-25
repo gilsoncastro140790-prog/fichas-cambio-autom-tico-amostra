@@ -1,3 +1,4 @@
+![mascote](mascote.webp)
 # Fichas de Câmbio Automático — Amostra Grátis
 
 Material de oficina criado por **Gilson de Castro** — mecânico em Itapiranga/SC, especialista em câmbio automático.
